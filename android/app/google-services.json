@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "309410306944",
+    "project_id": "carwash-da5b3",
+    "storage_bucket": "carwash-da5b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:309410306944:android:a2a2d0636e0b814cf23f65",
+        "android_client_info": {
+          "package_name": "com.example.carwash"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrp923WNnKOlsdOzuZoJ7NNwJhxEPo3n0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

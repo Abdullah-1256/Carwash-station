@@ -1,0 +1,32 @@
+abstract class AppRoutes {
+  static const String splash = '/splash';
+  static const String onboarding = '/onboarding';
+  static const String login = '/login';
+  static const String otpEmail = '/otp-email';
+  static const String otpVerify = '/otp-verify';
+  static const String otpVerification = '/otp-verification';
+  static const String register = '/register';
+  static const String home = '/home';
+  static const String adminDashboard = '/admin/dashboard';
+  static const String adminBookings = '/admin/bookings';
+  static const String adminBookingDetail = '/admin/bookings/detail';
+  static const String adminUsers = '/admin/users';
+  static const String adminPayments = '/admin/payments';
+  static const String explore = '/explore';
+  static const String selectService = '/select-service';
+  static const String pickLocation = '/pick-location';
+  static const String schedule = '/schedule';
+  static const String payment = '/payment';
+  static const String confirmed = '/confirmed';
+  static const String tracking = '/tracking';
+  static const String bookings = '/bookings';
+  static const String rewards = '/rewards';
+  static const String review = '/review';
+  static const String profile = '/profile';
+  static const String editProfile = '/edit-profile';
+  static const String vehicles = '/vehicles';
+  static const String savedAddresses = '/saved-addresses';
+  static const String paymentMethods = '/payment-methods';
+  static const String paymentSlips = '/payment-slips';
+  static const String accountHistory = '/account-history';
+}
